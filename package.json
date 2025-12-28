@@ -1,0 +1,17 @@
+{
+  "name": "astro-shared",
+  "version": "1.0.0",
+  "description": "Shared code repository for Astro.js projects with PHP API backend",
+  "private": true,
+  "scripts": {
+    "sync-api": "./scripts/sync-api.sh"
+  },
+  "keywords": [
+    "astro",
+    "php",
+    "api",
+    "shared"
+  ],
+  "author": "",
+  "license": "MIT"
+}

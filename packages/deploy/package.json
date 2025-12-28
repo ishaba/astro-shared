@@ -1,0 +1,22 @@
+{
+  "name": "@astro-shared/deploy",
+  "version": "1.0.0",
+  "description": "Shared deployment utilities for Astro projects",
+  "type": "module",
+  "main": "index.ts",
+  "types": "index.ts",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "dependencies": {
+    "ora": "^9.0.0"
+  },
+  "keywords": [
+    "deployment",
+    "astro",
+    "rsync",
+    "ssh"
+  ],
+  "author": "",
+  "license": "MIT"
+}
